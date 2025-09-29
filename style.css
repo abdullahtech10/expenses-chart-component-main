@@ -1,0 +1,148 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --Red-500: hsl(10, 79%, 65%);
+    --Blue-300: hsl(186, 34%, 65%);
+    --Brown-950: hsl(25, 47%, 15%);
+    --Brown-400: hsl(28, 10%, 53%);
+    --Red-100: hsl(26, 66%, 93%);
+}
+
+body{
+    background: var(--Red-100);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    min-height: 100vh;
+    font-family: "DM Sans", sans-serif;
+    font-weight: 400;
+}
+
+.container{
+    width: 400px;
+}
+
+
+
+.balance-con{
+    background: var(--Red-500);
+    padding: 1rem;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+    color: white;
+}
+
+.chart-con{
+    background: white;
+    padding: 1rem;
+    border-radius: 5px;
+}
+
+.chart{
+    display: flex;
+    justify-content: space-between;
+    height: 200px;
+    align-items: flex-end;
+    padding-bottom: 1rem;
+}
+
+.wrapper{
+    display: flex;
+    /* position: relative; */
+    justify-content: end;
+    align-items: flex-end;
+    flex-direction: column;
+    height: 100%;
+    text-align: center;
+}
+
+.bar{
+    width: 30px;
+    background: var(--Red-500);
+    border-radius: 5px;
+    cursor: pointer;
+    position: relative;
+}
+
+.bar:hover{
+    background: hsl(10, 79%, 65%, .5);
+    
+}
+
+.highest{
+    background: var(--Blue-300);
+
+}
+
+.amount{
+    background: var(--Brown-950);
+    padding: 5px;
+    border-radius: 5px;
+    color: white;
+    position: absolute;
+    margin: 10px  auto;
+    font-size: 12px;
+    bottom: 100%;
+    opacity: 0;
+}
+
+.bar:hover .amount{
+    display: block;
+
+    opacity: 1;
+}
+
+.chart-con h3{
+    color: var(--Brown-950);
+    margin-bottom: 3rem;
+}
+
+
+.month-spending{
+    border-top: .5px solid var(--Red-100);
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    padding-top: 1rem;
+}
+
+p{
+    font-size: 14px;
+}
+
+.day{
+    text-align: center;
+}
+
+.chart-con p{
+    color: var(--Brown-400);
+}
+
+h1, .percent .para{
+    color: var(--Brown-950);
+    font-weight: 700;
+}
+
+.attribution {
+    font-size: 11px;
+    text-align: center;
+}
+
+.attribution a {
+    color: hsl(228, 45%, 44%);
+}
+
+@media (max-width:399px) {
+    .container{
+        width: 330px;
+    }
+}
